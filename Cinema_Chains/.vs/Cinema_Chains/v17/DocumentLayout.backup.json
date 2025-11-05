@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\bul\\bus_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B22426F-C2E4-4DB2-A8AE-38051E5839DD}|BUL\\BUL.csproj|solutionrelative:bul\\bus_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|d:\\nhom_5_cinema_chains_23_10\\cinema_chains\\dal\\dal_mathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_mathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\cinema_chains\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|d:\\nhom_5_cinema_chains_23_10\\cinema_chains\\cinema_chains\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|d:\\nhom_5_cinema_chains_23_10\\cinema_chains\\dal\\dal_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|d:\\nhom_5_cinema_chains_23_10\\cinema_chains\\cinema_chains\\frm_nhanvien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_nhanvien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|d:\\nhom_5_cinema_chains_23_10\\cinema_chains\\cinema_chains\\frm_quanlylichchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_quanlylichchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\dal\\dal_ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{917A9D50-9EA7-4BFC-AFDA-E12D47C0F198}|DAL\\DAL.csproj|solutionrelative:dal\\dal_ketnoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\cinema_chains\\frm_quanlylichchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_quanlylichchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\cinema_chains\\frm_hopdongld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\frm_hopdongld.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\cinema_chains\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5838FB-3454-4C4C-B422-69E492CCB19C}|Cinema_Chains\\Cinema_Chains.csproj|solutionrelative:cinema_chains\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Program.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Program.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Program.cs",
+              "RelativeToolTip": "Cinema_Chains\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:30:50.443Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DAL_MatHang.cs",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\DAL\\DAL_MatHang.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_MatHang.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\DAL\\DAL_MatHang.cs",
+              "RelativeToolTip": "DAL\\DAL_MatHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T02:45:35.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DAL_NhanVien.cs",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\DAL\\DAL_NhanVien.cs",
+              "RelativeDocumentMoniker": "DAL\\DAL_NhanVien.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\DAL\\DAL_NhanVien.cs",
+              "RelativeToolTip": "DAL\\DAL_NhanVien.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAAANkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T02:19:24.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Frm_NhanVien.Designer.cs",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_NhanVien.Designer.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_NhanVien.Designer.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_NhanVien.Designer.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_NhanVien.Designer.cs",
+              "ViewState": "AgIAAH8BAAAAAAAAAAArwJMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:59:47.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm_NhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_NhanVien.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_NhanVien.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_NhanVien.cs [Design]",
+              "RelativeToolTip": "Cinema_Chains\\Frm_NhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T01:57:05.519Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm_NhanVien.cs",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_NhanVien.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_NhanVien.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_NhanVien.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_NhanVien.cs",
+              "ViewState": "AgIAADgBAAAAAAAAAAAjwEQBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:11:12.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BUS_NhanVien.cs",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\BUL\\BUS_NhanVien.cs",
+              "RelativeDocumentMoniker": "BUL\\BUS_NhanVien.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\BUL\\BUS_NhanVien.cs",
+              "RelativeToolTip": "BUL\\BUS_NhanVien.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwDkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:13:06.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Frm_QuanLyLichChieu.cs",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "RelativeToolTip": "Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAUwLgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T02:00:53.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dal_KetNoi.cs",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\DAL\\dal_KetNoi.cs",
+              "RelativeDocumentMoniker": "DAL\\dal_KetNoi.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\DAL\\dal_KetNoi.cs",
+              "RelativeToolTip": "DAL\\dal_KetNoi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:04:01.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Frm_QuanLyLichChieu.cs [Design]",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_QuanLyLichChieu.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_QuanLyLichChieu.cs [Design]",
+              "RelativeToolTip": "Cinema_Chains\\Frm_QuanLyLichChieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:56:14.633Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Frm_HopDongLD.cs [Design]",
+              "DocumentMoniker": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_HopDongLD.cs",
+              "RelativeDocumentMoniker": "Cinema_Chains\\Frm_HopDongLD.cs",
+              "ToolTip": "D:\\Nhom_5_Cinema_Chains_23_10\\Cinema_Chains\\Cinema_Chains\\Frm_HopDongLD.cs [Design]",
+              "RelativeToolTip": "Cinema_Chains\\Frm_HopDongLD.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:00:11.738Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
